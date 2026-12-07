@@ -1,5 +1,7 @@
 ## About Me
-Data science researcher - thinking about (collecting & studying & modelling & presenting) data from all areas. Consultant @ Acadia
+Data science researcher - thinking about (collecting & studying & modelling & presenting) data from all areas. 
+
+Principal Consultant @ LSEG
 
 ## Socials
 [![joey](https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://joeyobrien.ie)
